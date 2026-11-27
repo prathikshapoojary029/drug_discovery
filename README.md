@@ -2,7 +2,7 @@
 
 Computational screening of 155 plant-derived compounds for potential bioinsecticidal activity, using pesticide-likeness filtering, pharmacokinetic profiling, QSAR modelling and molecular docking against key neuroreceptor targets.
 
-> **Status:** [Unpublished ]
+> **Status:** Unpublished
 > **Note:** All results are computational predictions and have not been validated experimentally.
 
 ## Background
@@ -32,12 +32,12 @@ Among the most invasive pests, Spodoptera frugiperda is a serious threat to over
 
 | Step | Tool or method |
 |---|---|
-| Docking | [PyRx] |
-| Target structures | [AChE, Oct-β1R, GABA receptor] |
-| Docking protocol | [Grid box settings, validation such as redocking and RMSD, if done] |
+| Docking | PyRx |
+| Target structures | AChE, Oct-β1R, GABA receptor of (**Spodoptera frugiperda** ) |
+| Docking protocol | Grid box settings, validation such as redocking and RMSD, if done |
 | Pharmacokinetics / ADMET | [SwissADME] |
-| QSAR | [Descriptor: PaDEL software, Multiple Linear Regression (MLR), train/test split, validation: add details] |
-| Visualisation | [ BIOVIA] |
+| QSAR | [Descriptor PaDEL software, Multiple Linear Regression (MLR), train/test split, validation: add details. |
+| Visualisation | BIOVIA |
 
 ## Repository structure
 
