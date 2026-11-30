@@ -1,0 +1,8 @@
+receptor = ache2.pdbqt
+exhaustiveness  = 16
+center_x = 34.2744152714
+center_y = 66.1858033924
+center_z = 9.70547211219
+size_x = 25.2221458743
+size_y = 22.7150675912
+size_z = 17.1354980409
