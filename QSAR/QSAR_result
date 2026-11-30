@@ -1,0 +1,21 @@
+The model indicates that the insecticidal activity of phytochemicals is mainly influenced by 11 descriptors, namely Geary autocorrelation-lag 7/weighted by atomic polarizability (GATS7p), Topological Polar Surface Area(TopoPSA), Number of hererocyclic rings(nHeteroRing), Number of hydrogen bond 
+acceptor(nHBa),Mean atomic Van derWaals volume(Mv), Mean atomic polarizability (Mp), Sum of Atomic Polarizabilities(apol), Number of Hydrogen 
+atoms (nH), Number of Nitrogen atoms (nN), Ghose-Crippen octanol water coefficient (ALogP) and Sum of the absolute value of the difference between atomic 
+polarizabilities of all bonded atoms in the molecule with polarizabilities (bpol). The resulting mathematical equation derived from the model is presented as follows: 
+
+Bioinsecticidal Activity = -2.61+  1.08*(GATS7p) +  -7.54E-002(TopoPSA)+ 3.70E-001*(nHeteroRing)   +  1.86E+000*(nHBa)   +  -7.89E+001*(Mv)   +  
+8.10E+001*(Mp)   +  9.96E-002*(apol)   +  -6.05E-002*(nH)   +  2.64E-001*(nN)   +  -2.37E-001*(ALogP)   +  -2.60E-001*(bpol)
+
+Correlation of descriptors with activity
+Descriptors	                                                          Activity
+Geary autocorrelation-lag 7/weighted by atomic polarizability(GATS7p) 	0.45
+Topological Polar Surface Area(TopoPSA) 	 0.13
+(nHeteroRing)	0.32
+Number of hydrogen bond acceptor (nHBa) 	0.39
+Mean atomic Van derWaals volume (Mv) 	0.30
+Mean atomic plarizability (Mp) 	 0.29
+Sum of Atomic Polarizabilities(apol) 	0.10
+Number of Hydrogen atoms (nH) 	 -0.02
+Number of Nitrogen atoms  (nN) 	0.26
+Ghose-Crippen octanol water coefficient  (ALogP)	 -0.28
+(bpol) 	(0.07
