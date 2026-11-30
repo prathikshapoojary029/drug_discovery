@@ -1,20 +1,22 @@
 # In-silico Screening of Phytochemicals Against the Fall Armyworm (*Spodoptera frugiperda*)
 
-Computational screening of 155 plant-derived compounds for potential bioinsecticidal activity, using pesticide-likeness filtering, pharmacokinetic profiling, QSAR modelling and molecular docking against key neuroreceptor targets.
+Computational screening of 155 plant-derived compounds for potential bioinsecticidal activity, using target-activity prediction, chemical classification, ADMET profiling, QSAR modelling and molecular docking against key neuroreceptor targets.
 
-> **Status:** Unpublished
+> **Status:** [Unpublished ]
 > **Note:** All results are computational predictions and have not been validated experimentally.
 
 ## Background
-Among the most invasive pests, Spodoptera frugiperda is a serious threat to over 350 plant species, which include cereals, legumes, vegetables and cash crops. Its ability to attack crops from the seedling to the cob-formation stage and  a strong migratory ability cause total yield loss. At present, synthetic pesticides are used against Spodoptera frugiperda; however, the species is highly adaptable and has developed resistance to synthetic pesticide classes such as organophosphates, carbamates, diamides, avermectins, etc., along with biopesticides such as Bt.
+
+The fall armyworm is a highly destructive agricultural pest that causes significant crop losses worldwide. Sustainable, eco-friendly control strategies are needed, and plant-derived compounds are a promising source. This project screens phytochemicals in silico to prioritise candidates for further study.
 
 ## Workflow
 
-1. **Compound set:** 155 phytochemicals evaluated.
-2. **Pesticide-likeness filtering:** Tice's rule applied to identify compounds with insecticidal properties.
-3. **Pharmacokinetic profiling:** gastrointestinal absorption and blood-brain barrier permeability assessed for the compounds passing the filter.
-4. **QSAR analysis:** molecular descriptors correlated with insecticidal activity.
-5. **Molecular docking:** binding of the compounds to neuroreceptor targets of *S. frugiperda*: AChE, Oct-β1R and the GABA receptor.
+1. **Compound collection:** 155 phytochemicals were collected from the published literature, searching PubMed, Scopus and Google Scholar with the terms "phytochemical", "allelochemical", "compounds", "natural compound" and "natural phytocompound".
+2. **Dataset screening:** ProTox-II was used to predict activity against selected insect neuroreceptors, including the GABA receptor and acetylcholinesterase (AChE).
+3. **Classification:** all compounds were classified into chemical classes using the ClassyFire web server.
+4. **ADMET analysis:** performed with the SwissADME web server,Tice's rule was used to identify compounds with insecticidal properties.
+5. **QSAR analysis:** molecular descriptors correlated with insecticidal activity.
+6. **Molecular docking:** binding of the compounds to neuroreceptor targets of *S. frugiperda*: AChE, Oct-β1R and the GABA receptor.
 
 ## Key results
 
@@ -26,18 +28,21 @@ Among the most invasive pests, Spodoptera frugiperda is a serious threat to over
 
 ## My contribution
 
-[Compound collection, ADMET analysis, molecular docking and visualisation.]
+[compound collection, ADMET analysis, molecular docking and visualisation. ]
 
 ## Methods and tools
 
 | Step | Tool or method |
 |---|---|
-| Docking | PyRx |
-| Target structures | AChE, Oct-β1R, GABA receptor of (**Spodoptera frugiperda** ) |
-| Docking protocol | Grid box settings, validation such as redocking and RMSD, if done |
-| Pharmacokinetics / ADMET | [SwissADME] |
-| QSAR | [Descriptor PaDEL software, Multiple Linear Regression (MLR), train/test split, validation: add details. |
-| Visualisation | BIOVIA |
+| Literature search | PubMed, Scopus, Google Scholar |
+| Target-activity prediction | ProTox-II |
+| Chemical classification | ClassyFire |
+| ADMET | SwissADME |
+| QSAR | [PaDDEL software,Multiple Linear Regression (MLR) implemented in EasyQSAR software] |
+| Docking | [ PyRx] |
+| Target structures | [AChE, Oct-β1R, GABA receptor: add PDB IDs or model source] |
+| Docking protocol | [Grid box settings, validation such as redocking and RMSD, if done] |
+| Visualisation | [PyMOL / BIOVIA: add only what you used] |
 
 ## Repository structure
 
@@ -45,17 +50,17 @@ Among the most invasive pests, Spodoptera frugiperda is a serious threat to over
 .
 ├── README.md
 ├── data/
-│   └── compounds.csv          # compound names and SMILES (if you may share)
+│   └── admet_passed_compounds.csv   # compounds that passed ADMET screening
 ├── docking/
-│   ├── config/                # grid box and docking settings
-│   └── results_summary.csv    # binding energies per compound and target
+│   ├── config/                      # grid box and docking settings per target
+│   └── results_summary.csv          # binding energies per compound and target
 ├── qsar/
-│   └── descriptors_summary.csv
-├── figures/                   # docking poses and plots
-└── .gitignore                 # keeps large raw output files out of the repository
+│   └── descriptors_summary.csv      # descriptors and activity used for QSAR
+├── figures/                         # docking poses and plots
+└── .gitignore                       # keeps large raw output files out of the repository
 ```
 
-Adjust this to match what you actually upload.
+Adjust this to match what you actually upload. The full 155-compound list is not included.
 
 ## Limitations
 
