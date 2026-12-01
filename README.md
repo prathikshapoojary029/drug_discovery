@@ -1,29 +1,32 @@
 # In-silico Screening of Phytochemicals Against the Fall Armyworm (*Spodoptera frugiperda*)
 
-Computational screening of 155 plant-derived compounds for potential bioinsecticidal activity, using target-activity prediction, chemical classification, ADMET profiling, QSAR modelling and molecular docking against key neuroreceptor targets.
+Computational screening of 155 plant-derived compounds for potential bioinsecticidal activity, using chemical classification, ADMET profiling, QSAR modelling and molecular docking against key neuroreceptor targets.
 
 > **Status:** [Unpublished ]
 > **Note:** All results are computational predictions and have not been validated experimentally.
 
 ## Background
 
-The fall armyworm is a highly destructive agricultural pest that causes significant crop losses worldwide. Sustainable, eco-friendly control strategies are needed, and plant-derived compounds are a promising source. This project screens phytochemicals in silico to prioritise candidates for further study.
+The fall armyworm (Spodoptera frugiperda) attacks over 350 crop species and resists many synthetic pesticides and Bt, so safer alternatives are needed. This project screens phytochemicals in silico to prioritise candidates for further study. This project screens phytochemicals in silico, using docking against AChE, GABA and octopamine receptors, ADMET analysis and QSAR, to identify promising bioinsecticide candidates.
 
 ## Workflow
 
 1. **Compound collection:** 155 phytochemicals were collected from the published literature, searching PubMed, Scopus and Google Scholar with the terms "phytochemical", "allelochemical", "compounds", "natural compound" and "natural phytocompound".
 2. **Dataset screening:** ProTox-II was used to predict activity against selected insect neuroreceptors, including the GABA receptor and acetylcholinesterase (AChE).
-3. **Classification:** all compounds were classified into chemical classes using the ClassyFire web server.
-4. **ADMET analysis:** performed with the SwissADME web server,Tice's rule was used to identify compounds with insecticidal properties.
-5. **QSAR analysis:** molecular descriptors correlated with insecticidal activity.
-6. **Molecular docking:** binding of the compounds to neuroreceptor targets of *S. frugiperda*: AChE, Oct-β1R and the GABA receptor.
+3. **Classification:** All compounds were classified into chemical classes using the ClassyFire web server.
+4. **ADMET analysis:** Performed with the SwissADME web server,Tice's rule was used to identify compounds with insecticidal properties.
+5. **QSAR analysis:** Molecular descriptors correlated with insecticidal activity.
+6. **Molecular docking:** Binding of the compounds to neuroreceptor targets of *S. frugiperda*: AChE, Oct-β1R and the GABA receptor.
 
 ## Key results
 
+- The chemical classification indicated that Alkaloids and derivatives constituted the largest proportion of the dataset,suggesting selected
+  alkaloid-rich phytochemicals may interfere with multiple neural receptors, potentially enhancing insecticidal efficacy
 - 34 of the 155 phytochemicals were identified as having insecticidal properties by Tice's rule.
 - 32 of these 34 showed favourable gastrointestinal absorption and appreciable blood-brain barrier permeability.
 - QSAR analysis correlated activity with the descriptors GATS7p, TopoPSA, nHeteroRing, nHBa, Mv, Mp, apol, nH, nN, ALogP and bpol (r² = 0.99).
-- Docking against AChE, Oct-β1R and the GABA receptor gave binding affinities from −9.6 to −1.5 kcal/mol, suggesting possible multi-target neurotoxic mechanisms.
+- Docking against AChE, Oct-β1R and the GABA receptor gave binding affinities from −9.6 to −1.5 kcal/mol, suggesting possible multi-target
+  neurotoxic mechanisms.
 - Four compounds ranked highest by binding affinity: **Alstophylline, Sanguinarine, Angustilobine B and Alstovenine**.
 
 ## My contribution
