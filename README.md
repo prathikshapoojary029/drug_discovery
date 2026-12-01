@@ -55,7 +55,7 @@ The fall armyworm (Spodoptera frugiperda) attacks over 350 crop species and resi
 ├── docking/
 │   ├── Ache_conf.txt                      # grid box and docking settings per target
 |   ├── GABA_conf.txt
-|   ├── 
+|   ├── Octopaminereceptorbeta-1R.text
 │   └── Docking_score.csv          # binding energies per compound and target
 ├── QSAR Analysis.pdf      # QSAR result with equation
 ├── figures.pdf                         # docking poses and plots
