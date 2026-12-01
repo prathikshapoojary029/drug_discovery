@@ -59,10 +59,8 @@ The fall armyworm (Spodoptera frugiperda) attacks over 350 crop species and resi
 ├── qsar/
 │   └── descriptors_summary.csv      # descriptors and activity used for QSAR
 ├── figures/                         # docking poses and plots
-└── .gitignore                       # keeps large raw output files out of the repository
-```
 
-Adjust this to match what you actually upload. The full 155-compound list is not included.
+```
 
 ## Limitations
 
