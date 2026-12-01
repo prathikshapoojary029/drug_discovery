@@ -38,11 +38,10 @@ The fall armyworm is a highly destructive agricultural pest that causes signific
 | Target-activity prediction | ProTox-II |
 | Chemical classification | ClassyFire |
 | ADMET | SwissADME |
-| QSAR | [PaDDEL software,Multiple Linear Regression (MLR) implemented in EasyQSAR software] |
-| Docking | [ PyRx] |
-| Target structures | [AChE, Oct-β1R, GABA receptor: add PDB IDs or model source] |
-| Docking protocol | [Grid box settings, validation such as redocking and RMSD, if done] |
-| Visualisation | [PyMOL / BIOVIA: add only what you used] |
+| QSAR | Descriptors from PaDDEL software,Multiple Linear Regression (MLR) implemented in EasyQSAR software |
+| Docking | PyRx |
+| Target structures | AChE, Oct-β1R, GABA receptor |
+| Visualisation |  BIOVIA |
 
 ## Repository structure
 
