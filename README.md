@@ -67,7 +67,4 @@ Literature review,compound collection, ADMET analysis, molecular docking and vis
 - The QSAR model was built on a limited set of compounds, so its predictive power on new compounds should be tested before drawing conclusions.
 - Docking scores depend on the protocol, scoring function and target structure used.
 
-## Contact
 
-Prathiksha H | B.Tech Biotechnology, NMAM Institute of Technology, Nitte
-[Email] | [LinkedIn URL]
