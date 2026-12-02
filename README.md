@@ -14,7 +14,7 @@ The fall armyworm (Spodoptera frugiperda) attacks over 350 crop species and resi
 1. **Compound collection:** 155 phytochemicals were collected from the published literature, searching PubMed, Scopus and Google Scholar with the terms "phytochemical", "allelochemical", "compounds", "natural compound" and "natural phytocompound".
 2. **Dataset screening:** ProTox-II was used to predict activity against selected insect neuroreceptors, including the GABA receptor and acetylcholinesterase (AChE).
 3. **Classification:** All compounds were classified into chemical classes using the ClassyFire web server.
-4. **ADMET analysis:** Performed with the SwissADME web server,Tice's rule was used to identify compounds with insecticidal properties.
+4. **ADMET analysis:** Performed with the SwissADME web server,Tice's rule following criteria: molecular weight (MW) between 150–500 Da, MLogP (CLogP) between 0–5, hydrogen bond donors (HBD) ≤ 2, hydrogen bond acceptors (HBA) between 1–8, and rotatable bonds (RB) < 12.
 5. **QSAR analysis:** Molecular descriptors correlated with insecticidal activity.
 6. **Molecular docking:** Binding of the compounds to neuroreceptor targets of *S. frugiperda*: AChE, Oct-β1R and the GABA receptor.
 
@@ -51,8 +51,7 @@ The fall armyworm (Spodoptera frugiperda) attacks over 350 crop species and resi
 ```
 .
 ├── README.md
-├── ADMET_passed.csv   # compounds that passed ADMET screening based on  Tice's rule
-├── docking/
+├── ADMET_passed.csv   # ADMET screening based on  Tice's rule 
 │   ├── Ache_conf.txt                      # grid box and docking settings per target
 |   ├── GABA_conf.txt
 |   ├── Octopaminereceptorbeta-1R.text
