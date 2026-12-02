@@ -52,10 +52,11 @@ Literature review,compound collection, ADMET analysis, molecular docking and vis
 .
 ├── README.md
 ├── ADMET_passed.csv   # ADMET screening based on  Tice's rule 
-│   ├── Ache_conf.txt                      # grid box and docking settings per target
-|   ├── GABA_conf.txt
-|   ├── Octopaminereceptorbeta-1R.text
-│   └── Docking_score.csv          # binding energies per compound and target
+├──Docking
+    ├── Ache_conf.txt                      # grid box and docking settings per target
+    ├── GABA_conf.txt
+    ├── Octopaminereceptorbeta-1R.text
+    └── Docking_score.csv          # binding energies per compound and target
 ├── QSAR Analysis.pdf              # QSAR result with equation
 ├── figures.pdf                    # docking interaction and plots
 
