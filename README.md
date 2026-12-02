@@ -31,7 +31,7 @@ The fall armyworm (Spodoptera frugiperda) attacks over 350 crop species and resi
 
 ## My contribution
 
-[Compound collection, ADMET analysis, molecular docking and visualisation. ]
+Literature review,compound collection, ADMET analysis, molecular docking and visualisation. 
 
 ## Methods and tools
 
