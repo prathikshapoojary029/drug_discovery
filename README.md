@@ -23,7 +23,7 @@ The fall armyworm (Spodoptera frugiperda) attacks over 350 crop species and resi
 - The chemical classification indicated that Alkaloids and derivatives constituted the largest proportion of the dataset,suggesting selected
   alkaloid-rich phytochemicals may interfere with multiple neural receptors, potentially enhancing insecticidal efficacy
 - 34 of the 155 phytochemicals were identified as having insecticidal properties by Tice's rule.
-- 32 of these 34 showed favourable gastrointestinal absorption and appreciable blood-brain barrier permeability.
+- 32 of these 34 showed favourable gastrointestinal absorption and appreciable blood-brain barrier permeability BOILED-Egg plot .
 - QSAR analysis correlated activity with the descriptors GATS7p, TopoPSA, nHeteroRing, nHBa, Mv, Mp, apol, nH, nN, ALogP and bpol (r² = 0.99).
 - Docking against AChE, Oct-β1R and the GABA receptor gave binding affinities from −9.6 to −1.5 kcal/mol, suggesting possible multi-target
   neurotoxic mechanisms.
@@ -31,17 +31,17 @@ The fall armyworm (Spodoptera frugiperda) attacks over 350 crop species and resi
 
 ## My contribution
 
-[compound collection, ADMET analysis, molecular docking and visualisation. ]
+[Compound collection, ADMET analysis, molecular docking and visualisation. ]
 
 ## Methods and tools
 
 | Step | Tool or method |
 |---|---|
-| Literature search | PubMed, Scopus, Google Scholar |
+| Literature search | Google Scholar |
 | Target-activity prediction | ProTox-II |
 | Chemical classification | ClassyFire |
 | ADMET | SwissADME |
-| QSAR | Descriptors from PaDDEL software,Multiple Linear Regression (MLR) implemented in EasyQSAR software |
+| QSAR | Descriptors from PaDEL software,Multiple Linear Regression (MLR) implemented in EasyQSAR software |
 | Docking | PyRx |
 | Target structures | AChE, Oct-β1R, GABA receptor |
 | Visualisation |  BIOVIA |
@@ -51,14 +51,14 @@ The fall armyworm (Spodoptera frugiperda) attacks over 350 crop species and resi
 ```
 .
 ├── README.md
-├── ADMET_passed.csv   # compounds that passed ADMET screening
+├── ADMET_passed.csv   # compounds that passed ADMET screening based on  Tice's rule
 ├── docking/
 │   ├── Ache_conf.txt                      # grid box and docking settings per target
 |   ├── GABA_conf.txt
 |   ├── Octopaminereceptorbeta-1R.text
 │   └── Docking_score.csv          # binding energies per compound and target
-├── QSAR Analysis.pdf      # QSAR result with equation
-├── figures.pdf                         # docking poses and plots
+├── QSAR Analysis.pdf              # QSAR result with equation
+├── figures.pdf                    # docking interaction and plots
 
 ```
 
